@@ -75,6 +75,7 @@ None
   ### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (Andreas Ruttkamp) [#379] process.exit() corrected
 
 ### 1.3.0 (2026-11-01)
 - (Andreas Ruttkamp) Admin rebuilt with jsonConfig: parameters are selected per section (battery, dc_conv, g_sync, ...) in selection lists
