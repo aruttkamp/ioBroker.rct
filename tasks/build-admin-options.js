@@ -137,9 +137,10 @@ if (process.argv.includes('--check')) {
     ].filter(Boolean);
     if (outdated.length) {
         console.error(`${outdated.join(' and ')} outdated - run "npm run build:admin"`);
-        process.exit(1);
+        process.exitCode = 1;
+    } else {
+        console.log(`admin configuration is up to date (${count} parameters in ${rct.configSections.length} sections)`);
     }
-    console.log(`admin configuration is up to date (${count} parameters in ${rct.configSections.length} sections)`);
 } else {
     fs.writeFileSync(CONFIG_FILE, `${JSON.stringify(config, null, 4)}\n`);
     fs.writeFileSync(PACKAGE_FILE, `${JSON.stringify(pkg, null, 2)}\n`);
