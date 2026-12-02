@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "rct",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "news": {
+      "1.3.1": {
+        "en": "[#379] process.exit() corrected",
+        "de": "[#379] process.exit () behoben",
+        "ru": "[#379] исправлен process.exit ()",
+        "pt": "[#379] process.exit () corrigido",
+        "nl": "[#379] process.exit () gecorrigeerd",
+        "fr": "[#379] process.exit () corrigé",
+        "it": "[#379] process.exit () corretto",
+        "es": "[#379] process.exit () corregido",
+        "pl": "[#379] process.exit () poprawiono",
+        "uk": "[#379] процес.exit () виправлено",
+        "zh-cn": "[#379] process.exit () 已修复"
+      },
       "1.3.0": {
         "en": "Admin rebuilt with jsonConfig: parameters are selected per section (battery, dc_conv, g_sync, ...) in selection lists\nexisting parameter list is migrated automatically to the new selection lists\nadmin tabs connection / parameters / expert settings, ip address validation, translations for all languages\nfix typo in parameter bat_mng_struct.k_reserve",
         "de": "Admin neu mit JsonConfig: Parameter werden pro Bereich (Akku, DC_CONV, G_Sync,...) in Auswahllisten gewählt\nBestehende Parameterliste wird automatisch in neue Listen migriert\nAdmin-Tabs, Verbindung, Parameter, Experteneinstellungen, IP-Adressprüfung, alle Sprachen\nTippfehler im Parameter bat_mng_struct.k_reserve",
@@ -80,19 +93,6 @@
         "pl": "\"(grid _ offset / android _ description) [# 262] (https: / / github.com / aruttkamp / ioBroker.rct / issues / 262)",
         "uk": "[#262](https://github.com/aruttkamp/ioBroker.rct/issues/262)",
         "zh-cn": "正确处理参数时没有“.”(网格_offset / android_description ) [# 262] (https://github.com/aruttkamp/ioBroker.rct/issues/262)"
-      },
-      "1.2.25": {
-        "en": "repro checker issues resolved\nnpm trusted publishing integrated",
-        "de": "repro checker probleme behoben\nnpm trusted publishing integriert",
-        "ru": "решены вопросы проверки pro checker\nnpm доверенное издание интегрировано",
-        "pt": "problemas do verificador repro resolvidos\nnpm publicação de confiança integrada",
-        "nl": "repro controleproblemen opgelost\nnpm vertrouwd publiceren geïntegreerd",
-        "fr": "problèmes de repro checker résolus\nnpm publication de confiance intégrée",
-        "it": "repro checker problemi risolti\nnpm affidabile pubblicazione integrata",
-        "es": "problemas de revisión resueltos\nedición integrada de confianza",
-        "pl": "rozwiązane kwestie repro checker\nnpm zaufane publikacje zintegrowane",
-        "uk": "проблеми репровізора вирішені\nnpm перевірене видання інтегроване",
-        "zh-cn": "重新检查器问题得到解决\nnpm 信任的出版集成"
       }
     },
     "titleLang": {
