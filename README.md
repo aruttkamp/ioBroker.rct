@@ -74,7 +74,7 @@ None
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.3.2 (2026-12-21)
 - (Andreas Ruttkamp) js-controller >= 7.0.7 required
 
 ### 1.3.1 (2026-12-02)
@@ -96,10 +96,6 @@ None
 
 ### 1.2.29 (2026-08-10)
 - (Andreas Ruttkamp) Update dependencies
-
-### 1.2.28 (2026-06-18)
-Improve Logging Consistency and Debug Handling
-#320
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "rct",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "news": {
+      "1.3.2": {
+        "en": "js-controller >= 7.0.7 required",
+        "de": "js-controller >= 7.0.7 nötig",
+        "ru": "требуется js-контроллер >= 7.0.7",
+        "pt": "js-controller >= 7.0.7 exige",
+        "nl": "js-controller >= 7.0.7 vereist",
+        "fr": "js-controller >= 7.0.7 requis",
+        "it": "js-controller >= 7.0.7 richiesto",
+        "es": "Se necesita js-controller >= 7.0.7",
+        "pl": "js-controller > = 7.0.7 wymagany",
+        "uk": "js-контролер >= 7.0.7 потрібно",
+        "zh-cn": "需要 js-controller >= 7.0.7"
+      },
       "1.3.1": {
         "en": "[#379] process.exit() corrected",
         "de": "[#379] process.exit () behoben",
@@ -80,19 +93,6 @@
         "pl": "Adapter wymaga node.js > = 22\nzaktualizowane zależności\nminimalna wersja dla admin teraz 7.6.20",
         "uk": "Адаптер вимагає node.js >= 22 тепер\nоновлені залежності\nмінімальна версія для адміністратора зараз 7.6.20",
         "zh-cn": "适配器需要节点.js 现在22\n更新依赖关系\n最低版本,现为7.6.20"
-      },
-      "1.2.26": {
-        "en": "correct handling for parameter without \".\" ( grid_offset / android_description ) [#262](https://github.com/aruttkamp/ioBroker.rct/issues/262)",
-        "de": "korrekte Handhabung für Parameter ohne \".\" (gitter_offset / android_description ) [#262](https://github.com/aruttkamp/ioBroker.rct/issues/262)",
-        "ru": "корректная обработка для параметра без \". ( grid_offset/android_description ) [#262] (https://github.com/aruttkamp/ioBroker.rct/issues/262)",
-        "pt": "( grid_offset / android_description ) [#262](https://github.com/aruttkamp/ioBroker.rct/issues/262)",
-        "nl": "correcte behandeling voor parameter zonder \".\" (raster_offset / android_description) [#262](https://github.com/aruttkamp/ioBroker.rct/issues/262)",
-        "fr": "( grid_offset / android_description ) [#262](https://github.com/aruttkamp/ioBroker.rct/issues/262)",
-        "it": "corretta gestione dei parametri senza \"\" (gr_offset / android_description ) [#262](https://github.com/aruttkamp/ioBroker.rct/issues/262)",
-        "es": "correcto manejo para parámetro sin \".\" ( grid_offset / android_description ) [#262](https://github.com/aruttkamp/ioBroker.rct/issues/262)",
-        "pl": "\"(grid _ offset / android _ description) [# 262] (https: / / github.com / aruttkamp / ioBroker.rct / issues / 262)",
-        "uk": "[#262](https://github.com/aruttkamp/ioBroker.rct/issues/262)",
-        "zh-cn": "正确处理参数时没有“.”(网格_offset / android_description ) [# 262] (https://github.com/aruttkamp/ioBroker.rct/issues/262)"
       }
     },
     "titleLang": {
