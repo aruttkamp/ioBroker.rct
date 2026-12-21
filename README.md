@@ -74,6 +74,9 @@ None
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (Andreas Ruttkamp) js-controller >= 7.0.7 required
+
 ### 1.3.1 (2026-12-02)
 - (Andreas Ruttkamp) [#379] process.exit() corrected
 
